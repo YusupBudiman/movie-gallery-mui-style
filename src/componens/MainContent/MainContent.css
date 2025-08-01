@@ -1,0 +1,44 @@
+.main-wrapper {
+  /* background: rgb(19, 23, 27);
+  border: 1.5px solid rgb(29, 36, 42); */
+  z-index: 5;
+  width: 60vw;
+  position: relative;
+  left: 2rem;
+  margin-top: 2rem;
+  height: auto;
+  padding: 20px;
+}
+
+.main-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.main-table table {
+  border-collapse: collapse;
+  width: 100%;
+  text-align: center;
+  background: rgb(112, 112, 112);
+}
+
+.main-table th,
+td {
+  border-bottom: 1px solid #fff;
+}
+
+@media (resolution: 1.5dppx) {
+  .main-wrapper {
+    width: 51vw;
+    left: 20rem;
+  }
+}
+
+.main-content H3{
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-size: 28px;
+}
+.main-content p{
+  padding: 0.5rem 0 0.5rem 0.5rem;
+}

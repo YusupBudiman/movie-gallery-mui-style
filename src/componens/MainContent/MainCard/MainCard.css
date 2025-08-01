@@ -1,0 +1,143 @@
+.card-wrapper {
+  width: 61vw;
+  z-index: 20;
+  padding: 0.5rem;
+}
+
+.card-content::-webkit-scrollbar {
+  height: 4px;
+}
+
+.card-content::-webkit-scrollbar-thumb {
+  background: rgb(98, 173, 247);
+}
+
+.card-content::-webkit-scrollbar-thumb:hover {
+  background: rgb(149, 200, 250);
+}
+
+.card-content::-webkit-scrollbar-track {
+  background: rgb(18, 34, 49);
+}
+
+.style-card-btn {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.style-card-btn button {
+  padding: 0.2rem 0.8rem 0.2rem 0.8rem;
+  background: rgb(16, 20, 24);
+  border: 1.3px solid rgb(29, 36, 42);
+  color: rgb(98, 173, 247);
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.style-card-btn button:hover {
+  background: rgb(31, 38, 46);
+  border-color: rgb(57, 69, 81);
+}
+
+.style-card-btn button p {
+  color: #fff;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.card-content {
+  width: 60vw;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  padding: 1rem 0.5rem 1rem 0.5rem;
+  background: rgb(19, 23, 27);
+  border: 1.5px solid rgb(29, 36, 42);
+  margin: 1rem 0 1rem 0;
+  gap: 2rem;
+  overflow: hidden;
+  overflow-x: auto;
+  flex-wrap: nowrap;
+}
+
+.card-main {
+  width: 10vw;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-decoration: none;
+  border: 1.5px solid rgb(29, 36, 42);
+  border-radius: 8px;
+  padding: 0 0 0.5rem 0;
+}
+
+.card-main:hover {
+  background: rgb(31, 38, 46);
+  border-color: rgb(57, 69, 81);
+}
+
+.card-image {
+  border-radius: 8px 8px 0 0;
+  -webkit-border-radius: 8px 8px 0 0;
+  -moz-border-radius: 8px 8px 0 0;
+  -ms-border-radius: 8px 8px 0 0;
+  -o-border-radius: 8px 8px 0 0;
+}
+
+.deskripsi-movie {
+  padding: 0.5rem 0 1rem 1rem;
+}
+
+.deskripsi-movie h3 {
+  color: rgb(225, 225, 225);
+  font-size: 14px;
+}
+
+.deskripsi-movie p {
+  color: rgb(168, 176, 188);
+  font-size: 12px;
+}
+
+.rate-movie {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding-right: 1rem;
+}
+
+.rate {
+  display: flex;
+  color: orange;
+  gap: 2px;
+}
+
+.rate p {
+  font-weight: 400;
+  font-size: 11px;
+}
+
+.view-movie {
+  width: auto;
+  display: flex;
+  justify-content: flex-end;
+  padding-right: 0.5rem;
+}
+
+.view-movie button {
+  width: 3rem;
+  height: 1rem;
+  font-size: 10px;
+  align-items: center;
+  font-weight: 600;
+  background: orange;
+  border: none;
+  border-radius: 5px;
+}
+
+.view-movie button:hover {
+  background: rgb(151, 98, 0);
+}

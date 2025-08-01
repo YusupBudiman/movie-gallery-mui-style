@@ -1,0 +1,158 @@
+.wrapper-navbar2 {
+  background: rgb(16, 20, 24);
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  backdrop-filter: blur(50px);
+  padding-left: 1.5rem;
+  border-bottom: 1.3px solid rgb(29, 36, 42);
+}
+
+.logos {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+}
+
+.logo {
+  width: 3rem;
+  height: auto;
+}
+
+.logo-name a {
+  color: rgb(102, 178, 255);
+  text-decoration: none;
+  font-size: 0.8rem;
+  font-weight: 500;
+  padding-right: 1rem;
+}
+.logodown {
+  position: relative;
+  top: 0.5rem;
+}
+
+
+.namelogo p {
+  color: rgb(102, 116, 137);
+  font-size: 0.8rem;
+  font-weight: 800;
+  font-family: "Rowdies", sans-serif;
+}
+
+.nav2-content {
+  max-width: 1300px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 0;
+}
+
+.nav2-content ul {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+  list-style: none;
+}
+
+.nav2-content li {
+  margin: 0.5rem;
+}
+
+.nav2-item {
+  color: #000;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+/* CSS NAVBAR RIGHR START */
+.rightnav {
+  display: flex;
+  padding-right: 0.5rem;
+  margin: 0;
+  gap: 0.5rem;
+  position: fixed;
+  right: 0;
+}
+
+.event {
+  background: rgb(18, 34, 49);
+  color: rgb(98, 173, 247);
+  font-size: 12px;
+  font-weight: 600;
+  font-family: monospace;
+  border: 1.3px solid rgb(29, 36, 42);
+  border-radius: 12px;
+  -webkit-border-radius: 12px;
+  -moz-border-radius: 12px;
+  -ms-border-radius: 12px;
+  -o-border-radius: 12px;
+  padding: 0.5rem 1rem 0.5rem 1rem;
+  cursor: pointer;
+}
+
+.event:hover {
+  background: rgb(7, 44, 81);
+  border-color: rgb(0, 76, 152);
+  color: rgb(149, 200, 250);
+}
+
+.github,
+.notif,
+.setting {
+  color: rgb(102, 178, 255);
+  background: rgb(16, 20, 24);
+  border: 1.3px solid rgb(29, 36, 42);
+  border-radius: 12px;
+  cursor: pointer;
+  -webkit-border-radius: 12px;
+  -moz-border-radius: 12px;
+  -ms-border-radius: 12px;
+  -o-border-radius: 12px;
+}
+
+.github:hover,
+.notif:hover,
+.setting:hover,
+.search:hover {
+  background: rgb(31, 38, 46);
+  border-color: rgb(57, 69, 81);
+}
+
+.search {
+  border: 1.3px solid rgb(29, 36, 42);
+  background: rgb(23, 29, 34);
+  display: flex;
+  border-radius: 10px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+  cursor: pointer;
+}
+
+.icon-search {
+  color: rgb(98, 173, 247);
+  margin: 0.5rem 0 0.5rem 0;
+}
+.search p {
+  color: #fff;
+  margin: 0.8rem 0.5rem 0 0.2rem;
+  font-size: 0.8rem;
+  font-weight: 300;
+}
+
+.search button {
+  margin: 0.5rem 0 0.5rem 1rem;
+  padding: 0.3rem 0.5rem 0.3rem 0.5rem;
+  background: rgb(20, 26, 31);
+  border: 1.3px solid rgb(29, 36, 42);
+  font-size: 11px;
+  font-weight: 600;
+  color: rgb(176, 184, 196);
+  border-radius: 6px;
+  -webkit-border-radius: 6px;
+  -moz-border-radius: 6px;
+  -ms-border-radius: 6px;
+  -o-border-radius: 6px;
+}

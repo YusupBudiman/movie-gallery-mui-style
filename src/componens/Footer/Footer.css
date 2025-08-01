@@ -1,0 +1,171 @@
+.footer-wrapper {
+  z-index: 50;
+  padding: 0.5rem 0 0 0;
+  position: relative;
+  bottom: 0;
+  overflow: hidden;
+}
+
+.footer-content {
+  background: rgb(16, 20, 24);
+  border-top: 1.3px solid rgb(29, 36, 42);
+  max-width: 100vw;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 1rem;
+}
+
+.footer-top {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  padding: 1rem 2rem 1rem 0;
+  align-items: flex-start;
+  justify-content: space-around;
+  gap: 1rem;
+}
+
+.footer-top h3 {
+  color: #fff;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.footer-top a,
+.footer-top p {
+  text-decoration: none;
+  color: rgb(168, 176, 188);
+}
+
+.footer-top a:hover{
+    color: #fff;
+    border-radius: 10px;
+    padding: 0 0.7rem 0 0.7rem;
+    border-left: 1.3px solid #fff;
+    border-right: 1.3px solid #fff;
+    transition: all 0.3s ease;
+    -webkit-transition: all 0.3s ease;
+    -moz-transition: all 0.3s ease;
+    -ms-transition: all 0.3s ease;
+    -o-transition: all 0.3s ease;
+}
+
+.top-line1,
+.top-line1,
+.top-line3,
+.top-line4 {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.btn-email {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  border: 1.3px solid rgb(29, 36, 42);
+  background: rgb(23, 29, 34);
+  display: flex;
+  border-radius: 10px;
+}
+
+.btn-email:hover {
+  background: rgb(31, 38, 46);
+  border-color: rgb(57, 69, 81);
+}
+
+.btn-email input {
+  background: transparent;
+  border: none;
+  width: 14rem;
+  padding: 0.5rem;
+  font-size: 14px;
+  color: #fff;
+}
+
+.btn-email input[type="text"]:focus {
+  outline: none;
+}
+
+.btn-email button {
+  margin: 0.5rem 1rem 0.5rem 1rem;
+  padding: 0.5rem;
+  border-radius: 10px;
+  background: rgb(20, 26, 31);
+  border: 1.3px solid rgb(29, 36, 42);
+  font-size: 10px;
+  font-weight: 500;
+  color: rgb(176, 184, 196);
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+}
+
+.btn-email button:hover {
+  background: rgb(31, 38, 46);
+  border-color: rgb(57, 69, 81);
+  color: #fff;
+}
+
+.btn-appstore {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+  padding: 0.5rem 0 0.5rem 0;
+}
+
+.btn-appstore button {
+  background: rgb(20, 26, 31);
+  border: 1.3px solid rgb(29, 36, 42);
+  display: flex;
+  flex-direction: row;
+  gap: 0.5rem;
+  padding: 0.5rem;
+  border-radius: 8px;
+  -webkit-border-radius: 8px;
+  -moz-border-radius: 8px;
+  -ms-border-radius: 8px;
+  -o-border-radius: 8px;
+}
+
+.btn-appstore button:hover {
+  background: rgb(31, 38, 46);
+  border-color: rgb(57, 69, 81);
+}
+
+.footer-icon-google {
+  width: 2rem;
+}
+
+.footer-icon-apple {
+  width: 2rem;
+}
+
+.text-store {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.text-store h3 {
+  font-size: 14px;
+}
+
+.text-store p {
+  font-size: 10px;
+}
+
+.footer-bottom {
+  width: 99vw;
+  height: auto;
+  margin: 0 0 1rem 2rem;
+  padding: 1rem 1rem 1rem 5rem;
+  display: flex;
+  flex-direction: column;
+}
